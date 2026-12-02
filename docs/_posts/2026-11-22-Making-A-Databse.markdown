@@ -2,7 +2,7 @@
 layout: post
 title:  "Database Update"
 date:   2026-11-22 01:18:00 -0600
-categories: UML
+categories: Networking
 ---
 
 ## Developing a Databse

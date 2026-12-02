@@ -2,7 +2,7 @@
 layout: post
 title:  "AI in Tasks"
 date:   2026-12-1 17:30:00 -0600
-categories: UML
+categories: AI
 ---
 
 ## When to use AI

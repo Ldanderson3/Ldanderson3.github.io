@@ -2,7 +2,7 @@
 layout: post
 title:  "Starting a Business - First Steps"
 date:   2026-10-01 12:42:00 -0600
-categories: Java
+categories: Business
 ---
 ## Starting a Business
 

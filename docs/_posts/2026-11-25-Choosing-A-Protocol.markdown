@@ -2,7 +2,7 @@
 layout: post
 title:  "Choosing a Protocol"
 date:   2026-11-25 11:29:00 -0600
-categories: UML
+categories: Networking
 ---
 
 ## Pros and Cons of Different Protocols
