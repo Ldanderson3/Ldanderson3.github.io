@@ -4,15 +4,25 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+## About this blog
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+My name is Luke Anderson, and this blog is a place for me to document what I am learning and building in computer science.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
+I started this blog to share projects and progress in networking, coding, homelabbing, and other areas of technology. My posts include lessons from completed projects, ideas for new systems, and explanations of technical topics that I am studying.
 
+The main goal is to keep a useful record of my work. By writing about a project, I can explain how it works, identify what I learned, and remember decisions that may be important later.
 
-[jekyll-organization]: https://github.com/jekyll
+## Topics
+
+I plan to write about:
+
+- Programming projects and the languages used to build them
+- Web development and application design
+- Networking and homelab systems
+- Databases and development tools
+- AI-assisted software development
+- Other computer science topics and achievements
+
+## Current interests
+
+I am most interested in learning through hands-on projects. That often means building an application, designing a system, researching a technology, and documenting the process along the way.

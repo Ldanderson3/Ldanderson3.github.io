@@ -24,11 +24,16 @@ description: >- # this means to ignore newlines until "baseurl:"
   This blog is created by Luke Anderson for posts about coding, networking, homelabbing, and any other computer science related accomplishments
 # baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://ldanderson3.github.io/" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: None
 github_username:  Ldanderson3
 
+header_pages:
+  - projects.markdown
+  - now.markdown
+  - homelab.markdown
+  - about.markdown
+
 # Build settings
-theme: minima
+theme: jekyll-theme-midnight
 plugins:
   - jekyll-feed
 
