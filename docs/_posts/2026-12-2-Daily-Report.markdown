@@ -10,7 +10,15 @@ When some people wake up and immediately scroll through social media, consuming 
 
 The goal is not to create more information to read. It is to replace several separate sources with a small, organized briefing. I want to know what changed, why it matters, and what action it requires. A news headline is less useful without context, and an email is not important just because it arrived in my inbox.
 
-You can view a sample of the report in the [Daily Report demo PDF](https://raw.githubusercontent.com/Ldanderson3/Ldanderson3.github.io/main/docs/_posts/Daily-Report-Demo-Final.pdf).
+Here is a sample of the report for Dec 2nd:
+
+<iframe
+  src="{{ '/assets/pdfs/Daily-Report-Demo-Final.pdf' | relative_url }}"
+  title="Daily Report demo PDF"
+  width="100%"
+  height="700">
+  <p>Your browser does not support embedded PDFs. <a href="{{ '/assets/pdfs/Daily-Report-Demo-Final.pdf' | relative_url }}">Open the Daily Report demo PDF</a>.</p>
+</iframe>
 
 ## What the report contains
 
