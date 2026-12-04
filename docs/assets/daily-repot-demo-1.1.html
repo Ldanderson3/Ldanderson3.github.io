@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daily Report (Demo) – December 3, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f8;--surface:#fff;--ink:#14202e;--muted:#5a6878;--line:#d9dfe7;--info:#1d4ed8;--infobg:#e8effd;--warn:#9a5b00;--warnbg:#fff3dc;--up:#0f7a4d;--dn:#b4380f;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1620;--surface:#18212d;--ink:#e8edf3;--muted:#9aa8b8;--line:#2b3746;--info:#7aa2ff;--infobg:#17233d;--warn:#ffc25c;--warnbg:#2e2412;--up:#4cc38a;--dn:#ff9a73;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1620;--surface:#18212d;--ink:#e8edf3;--muted:#9aa8b8;--line:#2b3746;--info:#7aa2ff;--infobg:#17233d;--warn:#ffc25c;--warnbg:#2e2412;--up:#4cc38a;--dn:#ff9a73;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 18px 56px}
+h1,h2{font-family:Newsreader,Georgia,"Times New Roman",serif;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:700}
+.date{color:var(--muted);margin:4px 0 20px}
+h2{font-size:1.35rem;margin:32px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+.box{border-left:4px solid var(--info);background:var(--infobg);padding:12px 16px;border-radius:6px;margin:8px 0}
+.box b{color:var(--info)}
+.box.warn{border-color:var(--warn);background:var(--warnbg)}.box.warn b{color:var(--warn)}
+.idx{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.idx.two{grid-template-columns:repeat(2,1fr)}
+.idx div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px}
+.idx span{display:block;color:var(--muted);font-size:.85rem}
+.idx strong{font-family:Newsreader,Georgia,serif;font-size:1.35rem}
+.idx em{font-style:normal;font-weight:600;font-size:.9rem}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.cap{color:var(--muted);font-size:.85rem;margin:6px 0 0}
+ul{margin:8px 0;padding-left:20px}li{margin:6px 0}
+.list{list-style:none;padding:0}
+.list li{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.tag{color:var(--muted);font-size:.9rem}
+.src{display:block;color:var(--muted);font-size:.8rem;margin-top:2px}
+.src a,a{color:var(--info)}
+details{margin-top:8px}summary{cursor:pointer;font-weight:600}
+@media (max-width:520px){.idx{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>Daily Report</h1>
+<p class="date">Thursday, December 3, 2026</p>
+
+<div class="box warn"><b>Commit reminder:</b> Make a commit today, even a small one. Repo: [your-repo].</div>
+<div class="box"><b>Heads up:</b> [Company] sent an update on your application.</div>
+
+<h2>Calendar &amp; Deadlines</h2>
+<ul class="list">
+<li><b>Saturday, Dec 5:</b> [Personal event], noon to 4 pm, [Venue].</li>
+<li><b>Upcoming:</b> Fed decision Dec 9 · Funding deadline Dec 11 · G20 Dec 14–15 (see Week Ahead).</li>
+</ul>
+
+<h2>Job Search Tracker</h2>
+<ul class="list">
+<li><b>Applied:</b> [Role 1] at [Company A] (screening submitted Dec 2) · [Company B] · [Company C] · [Company D] · [Role 2] at [Company E].</li>
+<li><b>Not moving forward:</b> [Company F].</li>
+<li><b>Interest:</b> A job board says [Company G] sees you as a top applicant for [Role 3].</li>
+<li><b>New alerts:</b> [Role 4] at [Company H] (+29 more) · [Role 5] at [Company I] · [Role 6] at [Company J] · [Role 7] at [Company K].</li>
+</ul>
+<p class="cap">Source: your inbox</p>
+
+<h2>Cert Countdown</h2>
+<div class="idx two">
+<div><span>[Certification 1] (target: [Month Year])</span><strong>~29 days</strong> <em class="tag">to Jan 1</em></div>
+<div><span>[Certifications 2 &amp; 3] (target: [Month Year])</span><strong>~149 days</strong> <em class="tag">to May 1</em></div>
+</div>
+<details><summary>Practice question: How many usable host addresses are in a /26 network?</summary>
+<p><b>62.</b> A /26 leaves 6 host bits, so 2<sup>6</sup> = 64 addresses, minus the network and broadcast addresses.</p></details>
+
+<h2>Weather: [Your City, ST]</h2>
+<ul>
+<li><b>Today:</b> Cloudy and 44°F now, high 46°, low 31°, with a 70% chance of snow and gusts to 23 mph.</li>
+<li><b>Friday:</b> High 47°, low 31°. <b>Saturday:</b> High 38°, 45% chance of snow, so check roads before heading out. <b>Sunday:</b> High 34°, low 17°.</li>
+</ul>
+
+<h2>Gold &amp; Silver</h2>
+<div class="idx two">
+<div><span>Gold spot / oz</span><strong>$3,762.70</strong> <em class="up">+$103.00</em></div>
+<div><span>Silver spot / oz</span><strong>$46.02</strong> <em class="up">+3.66%</em></div>
+</div>
+<p class="cap">Gold as of 2:58 PM ET, silver from the morning report. Quotes vary by source and time of day.<span class="src">Sources: <a href="https://www.kitco.com/charts/gold">Kitco gold price</a> · <a href="https://www.kitco.com/news/article/2026-12-03/gold-surges-above-3750-silver-rallies-us-jobless-claims-fall-kitco-am">Kitco AM Report</a></span></p>
+<ul><li>Both metals rallied after softer labor data and falling jobless claims.<span class="src">Source: <a href="https://www.usagold.com/daily-precious-metals-market-report-december-3-2026/">USAGOLD</a></span></li></ul>
+
+<h2>Stocks</h2>
+<div class="idx">
+<div><span>S&amp;P 500</span><strong>7,405.98</strong> <em class="up">+0.06%</em></div>
+<div><span>Nasdaq</span><strong>24,773.02</strong> <em class="up">+0.34%</em></div>
+<div><span>Dow</span><strong>51,156.87</strong> <em class="dn">−0.20%</em></div>
+</div>
+<p class="cap">Thursday’s close<span class="src">Source: <a href="https://swingfolio.com/daily/us/2026-12-03/afternoon">Swingfolio US close</a></span></p>
+<ul>
+<li>Cybersecurity stocks jumped after the NSA and two other federal agencies warned that AI discoveries could threaten today’s encryption. Palo Alto Networks gained about 14%, while MicroStrategy fell about 15% and bitcoin dropped about 11%.</li>
+<li>The Dow ended a seven-session winning streak as Salesforce fell about 5%.</li>
+<li>Investors are looking ahead to the Fed’s expected rate hike next week.<span class="src">Source: <a href="https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html">Zacks via Yahoo Finance</a></span></li>
+</ul>
+
+<h2>Tech</h2>
+<ul>
+<li><b>Nvidia:</b> CEO Jensen Huang faced a combative Senate Banking Committee hearing over AI chip exports to China and his ties to an alleged Chinese spy. He said his statements were truthful and testified that he believes Nvidia chips are being smuggled.<span class="src">Sources: <a href="https://www.wral.com/news/ap/12fa0-takeaways-from-a-combative-senate-hearing-for-nvidia-ceo-jensen-huang/">AP via WRAL</a> · <a href="https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/">Engadget</a></span></li>
+</ul>
+
+<h2>Cybersecurity &amp; Networking</h2>
+<ul>
+<li><b>Encryption warning:</b> The NSA and two other agencies said discoveries by US AI companies could threaten encryption in use today.</li>
+<li><b>Patch deadline today:</b> CISA added an actively exploited HFS server flaw (CVE-2026-61500) to its Known Exploited Vulnerabilities catalog and ordered federal agencies to patch by December 3.<span class="src">Source: <a href="https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/">BleepingComputer</a></span></li>
+<li><b>AI-driven attacks:</b> CISA issued an alert on defending against malicious use of agentic offensive frameworks.<span class="src">Source: <a href="https://www.cybersecuritydive.com/news/cisa-ai-artex-agentic-frameworks-warning/875989/">Cybersecurity Dive</a></span></li>
+</ul>
+
+<h2>Politics</h2>
+<ul>
+<li>The permitting reform bill passed Congress on Tuesday and is on the president’s desk.<span class="src">Source: <a href="https://www.worldoil.com/news/2026/12/1/congress-passes-baaja-permitting-reform-sending-landmark-bill-to-trump/">World Oil</a></span></li>
+<li>Government funding expires December 11.<span class="src">Source: <a href="https://www.fox32chicago.com/news/congress-returns-monday-shutdown-deadline-leadership-race-nvidia-hearings">FOX 32</a></span></li>
+</ul>
+
+<h2>Watch Market</h2>
+<ul>
+<li>WatchCharts’ October update: Omega fell 1.7% and Rolex fell 1.1% on the month, while the overall market index is up 7.5% over the past year.<span class="src">Source: <a href="https://watchcharts.com/articles/p/9545">WatchCharts</a></span></li>
+<li>Rolex’s share of Chrono24 sales dropped to about 30.5% from a 44% peak in 2022.<span class="src">Source: <a href="https://hypebeast.com/2026/8/rolex-market-share-cools-as-datejust-demand-rises">Hypebeast</a></span></li>
+</ul>
+
+<h2>Week Ahead</h2>
+<ul class="list">
+<li><b>Dec 5:</b> [Personal event].</li>
+<li><b>Dec 9:</b> Fed decision, with a rate hike expected.</li>
+<li><b>Dec 10:</b> Commerce Secretary Howard Lutnick expected before Senate Banking.</li>
+<li><b>Dec 11:</b> Government funding deadline.</li>
+<li><b>Dec 14–15:</b> G20 leaders meet at Trump National Doral in Miami.<span class="src">Lutnick and G20: <a href="https://www.riotimesonline.com/usa-canada-intelligence-brief-thursday-december-3-2026/">Rio Times brief</a></span></li>
+</ul>
+
+<h2>Email</h2>
+<p class="tag">your.name@example.com · 13 emails in the last day</p>
+<ul class="list">
+<li><b>Job alerts and applications:</b> covered in the Job Search Tracker above.</li>
+<li><b>Volunteering.</b> A local organization sent a new list of upcoming opportunities.</li>
+<li><b>Social network.</b> You appeared in 4 searches, plus post updates.</li>
+<li><b>Promotions.</b> Retail promotions, forum listings, newsletter.</li>
+</ul>
+</main>
+</body>
+</html>
