@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "UML for Web App"
-date:   2026-10-06 01:18:00 -0600
+date:   2026-10-07 01:18:00 -0600
 categories: UML
 ---
 

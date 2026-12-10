@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Is Claude Pro Worth It?"
-date:   2026-12-8 16:23:00 -0600
+date:   2026-12-08 16:23:00 -0600
 categories: AI
 ---
 

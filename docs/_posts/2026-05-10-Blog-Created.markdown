@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Blog Created!"
-date:   2026-05-10 2:36:14 -0600
+date:   2026-05-10 02:36:14 -0600
 categories: Blog Changes
 ---
 

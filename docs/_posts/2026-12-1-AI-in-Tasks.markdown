@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "AI in Tasks"
-date:   2026-12-1 17:30:00 -0600
+date:   2026-12-01 17:30:00 -0600
 categories: AI
 ---
 

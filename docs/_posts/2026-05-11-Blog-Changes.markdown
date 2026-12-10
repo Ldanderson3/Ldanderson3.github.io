@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Blog Changes"
-date:   2026-05-11 4:24:14 -0600
+date:   2026-05-11 04:24:14 -0600
 categories: Blog Changes
 ---
 
