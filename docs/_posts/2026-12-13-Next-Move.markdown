@@ -1,0 +1,15 @@
+---
+layout: post
+title:  "Next Moves"
+date:   2026-12-13 14:54:00 -0600
+categories: Business
+---
+
+## What's Next?
+
+The next move is a choice between improving the database or focusing early effort on marketing. Building the database is the stronger priority because the business cannot safely accept and fulfill custom orders without accurate inventory, compatible parts, customer information, and order records. A marketing campaign could attract attention, but it would create more risk if the website could not track a customer's watch configuration or prevent overselling unavailable parts.
+
+Marketing still has a clear value because it can test demand, build trust, and reveal which watch styles customers want. Starting with a small amount of organic content could provide useful feedback without requiring a large time or financial investment. However, marketing should remain limited until there is a reliable process for accepting an order, recording payment, and keeping inventory accurate.
+
+My current plan is to focus most effort on implementing and testing the database and checkout workflow, while spending a small amount of time creating useful product content. Once customers can browse available options and place orders reliably, marketing should receive more attention and become the main way to turn an established product process into steady sales.
+
