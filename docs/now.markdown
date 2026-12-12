@@ -6,9 +6,15 @@ permalink: /now/
 
 ## What I'm working on now
 
-Recent posts have focused on the Daily Report project and on using AI carefully in software work. This page is a snapshot of those topics; I can update it as my current focus changes.
+My current focus is moving the Inteliwatches web application from UML design into a working Java database and checkout system. I am prioritizing reliable inventory, order, payment, and customer records before expanding marketing or the product catalog.
 
 ## Recent Focus
+
+The implementation of the database for the InteliWatches business is underway, currently in the design phase.
+
+- [Database Update](/networking/2026/11/22/Database-Update.html)
+- [Choosing a Protocol](/networking/2026/11/25/Choosing-A-Protocol.html)
+- [From UML to Implementation](/java/2026/12/11/From-UML-to-Implementation.html)
 
 The Daily Report brings together email summaries, technology news, market information, and tasks. A recurring theme in the project notes is to treat AI output as a draft, keep important claims connected to their sources, and verify information before acting on it.
 
@@ -27,8 +33,10 @@ These are ideas documented in the project post, not a claim that each feature is
 
 ## Recently Documented
 
+- [Lessons From Founding a Startup](/business/2026/12/12/Lessons-From-Founding-a-Startup.html)
+- [From UML to Implementation](/java/2026/12/11/From-UML-to-Implementation.html)
 - [Choosing a Protocol](/networking/2026/11/25/Choosing-A-Protocol.html)
 - [Daily Report](/ai/2026/12/02/Daily-Report.html)
 - [AI in Tasks](/ai/2026/12/01/AI-in-Tasks.html)
 
-*Last updated: December 2, 2026*
+*Last updated: December 13, 2026*

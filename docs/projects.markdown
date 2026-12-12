@@ -19,12 +19,22 @@ Future ideas include a dashboard and a more complete task list with priorities, 
 
 ## Web Application
 
-This project explores a customizable product website backed by an inventory database. The plan includes letting customers configure products, checking inventory as they make changes, and assembling orders to specification.
+Inteliwatches is a customizable watch website backed by an inventory database. The design includes customer accounts, addresses, carts, wishlists, product reviews, orders, payments, shipments, promotions, support tickets, and administrator tools.
 
-The UML post documents the early system design, while the development post describes the project goals and structure.
+The UML diagrams establish the domain model, checkout sequence, shopping journey, and order lifecycle. The implementation phase is moving the design into Java classes and database records while reserving inventory during checkout and enforcing valid order-state transitions.
 
 - [UML for Web App](/uml/2026/10/06/UML-for-Web-App.html)
 - [Starting Development - Web App](/java/2026/09/23/Web-App-Developement.html)
+- [From UML to Implementation](/java/2026/12/11/From-UML-to-Implementation.html)
+
+## Inteliwatches Startup
+
+The business is planned around customized G-SHOCK watches sold through a product website. Early challenges include building trust without customer reviews, marketing with a limited budget, and choosing a manageable set of custom options instead of offering every possible combination.
+
+The current plan is to prioritize the database and checkout workflow so inventory and orders can be handled reliably. Limited organic marketing will continue while the technical foundation is developed.
+
+- [Lessons From Founding a Startup](/business/2026/12/12/Lessons-From-Founding-a-Startup.html)
+- [Next Moves](/business/2026/12/13/Next-Moves.html)
 
 ## Java Projects
 
