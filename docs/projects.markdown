@@ -42,3 +42,9 @@ Java learning led to a simple number-guessing game, building on an earlier versi
 
 - [Learning Java](/java/2026/06/23/Learning-Java.html)
 - [First Java Project - The Number Game](/java/2026/07/14/First-Java-Project.html)
+
+## AI-Assisted Workflows
+
+AI agents are used for recursive work that benefits from repeated review, including vulnerability checks, documentation updates, and logic-error analysis. Agent permissions and verification steps remain important so that changes are tested and hallucinations or unintended edits do not become part of the project unnoticed.
+
+- [AI Agents: Recursive Tasks](/ai/2026/12/15/AI-Agents.html)
