@@ -1,0 +1,14 @@
+---
+layout: post
+title:  "AI Agents: Recursive Tasks"
+date:   2026-12-15 13:09:00 -0600
+categories: AI
+---
+
+## Using AI agents for recursive tasks
+
+AI agents are especially useful for recursive tasks that involve repeatedly checking, improving, and reviewing the same work. For example, an agent can scan a project for vulnerabilities, identify inconsistencies in documentation, and look for logic errors in code. The important point is to give the agent a clear goal and a way to verify its results rather than accepting every response as correct. Keeping permissions and other safeguards in place helps limit unintended changes and makes it easier to catch hallucinations or incorrect assumptions. In practice, I treat an agent's output as a useful starting point, then review the changes and run tests before considering the work complete.
+
+## GitHub Agents
+
+GitHub agents can work directly with a repository to handle common software maintenance tasks, including those described above. I can use an agent on this blog's repository to review changes, update documentation, or investigate a potential issue without leaving the project context. Tasks should still have a focused scope and clear review criteria, because broad instructions can lead to unnecessary or unrelated edits. By requiring an agent to explain or demonstrate its work and by reviewing the resulting pull request, GitHub agents become a tool for extending my own review process rather than replacing it.
