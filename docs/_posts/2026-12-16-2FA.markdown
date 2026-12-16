@@ -1,0 +1,9 @@
+---
+layout: post
+title:  "2 Factor Authentication"
+date:   2026-12-16 14:14:00 -0600
+categories: Security
+---
+
+## 2 Factor Authentication on Github
+Two-factor authentication strengthens GitHub accounts by requiring both a password and a second verification method, such as an authenticator app, security key, or recovery code. GitHub is encouraging or requiring 2FA for many contributors and organization members as part of a broader effort to reduce account takeovers and protect source code, releases, and sensitive project settings. Enabling 2FA is therefore best viewed as a preventive measure: even if a password is stolen or reused, an attacker should not be able to sign in or push unauthorized changes to an affected repository.
