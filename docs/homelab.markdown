@@ -15,4 +15,4 @@ The homelab is also where the Inteliwatches database and web application could b
 HTTPS is the preferred protocol for internet-facing downloads because it supports authentication, firewalls, secure transfer, checksums, and resumable downloads. SFTP remains useful for controlled scheduled transfers, while shared storage is appropriate only for trusted computers on a managed local network.
 
 - [Choosing a Protocol](/networking/2026/11/25/Choosing-A-Protocol.html)
-- [Database Update](/networking/2026/11/22/Database-Update.html)
+- [Database Update](/networking/2026/11/22/Making-A-Databse.html)

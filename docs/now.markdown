@@ -12,9 +12,9 @@ My current focus is moving the Inteliwatches web application from UML design int
 
 The implementation of the database for the InteliWatches business is underway, currently in the design phase.
 
-- [Database Update](/networking/2026/11/22/Database-Update.html)
+- [Database Update](/networking/2026/11/22/Making-A-Databse.html)
 - [Choosing a Protocol](/networking/2026/11/25/Choosing-A-Protocol.html)
-- [From UML to Implementation](/java/2026/12/11/From-UML-to-Implementation.html)
+- [From UML to Implementation](/java/2026/11/11/UML-To-Implementation.html)
 
 The Daily Report brings together email summaries, technology news, market information, and tasks. A recurring theme in the project notes is to treat AI output as a draft, keep important claims connected to their sources, and verify information before acting on it.
 
@@ -38,8 +38,8 @@ These are ideas documented in the project post, not a claim that each feature is
 ## Recently Documented
 
 - [AI Agents: Recursive Tasks](/ai/2026/12/15/AI-Agents.html)
-- [Lessons From Founding a Startup](/business/2026/12/12/Lessons-From-Founding-a-Startup.html)
-- [From UML to Implementation](/java/2026/12/11/From-UML-to-Implementation.html)
+- [Lessons From Founding a Startup](/business/2026/12/12/Lessons-From-Starup.html)
+- [From UML to Implementation](/java/2026/11/11/UML-To-Implementation.html)
 - [Choosing a Protocol](/networking/2026/11/25/Choosing-A-Protocol.html)
 - [Daily Report](/ai/2026/12/02/Daily-Report.html)
 - [AI in Tasks](/ai/2026/12/01/AI-in-Tasks.html)
